@@ -1,0 +1,4 @@
+# One Minecraft name per line. Lines with # are ignored.
+Sekodaddy
+Faded_dreams
+CantdoNathen
